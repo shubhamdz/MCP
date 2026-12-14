@@ -1,0 +1,19 @@
+[project]
+name = "expence-tracker-mcp-server"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "shubhamdz", email = "shubhamkumar12000@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "fastmcp>=4.2.9",
+]
+
+[project.scripts]
+expence-tracker-mcp-server = "expence_tracker_mcp_server.main:main"
+
+[build-system]
+requires = ["uv_build>=0.12.5,<0.13.0"]
+build-backend = "uv_build"
